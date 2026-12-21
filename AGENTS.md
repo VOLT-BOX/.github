@@ -1,7 +1,8 @@
 # AI Agent Guidelines
 > Last Updated on: 12/21/2026
 
-- Default to `team`. Stay on `dev` if already there unless the user requests a switch. Never push to `main`.
+- Default to `dev` unless the user requests another branch. Never push to `main`.
+- Keep `lat.md/.cache/` ignored and untracked.
 - Keep AGENTS.md brief. Add only durable rules. Put examples and history in docs.
 - Verify before committing. Use one scoped conventional commit per task, amend unpublished corrections, then push. Check related issues and link only confirmed fixes. Use conventional PR titles. Omit AI attribution.
 - Treat unknown databases as live. Prefer read-only checks. Verify backups and get explicit approval for the exact target and operation before risky writes or downtime.
